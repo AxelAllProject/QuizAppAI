@@ -1,5 +1,5 @@
 # Image de développement du frontend React (serveur Vite).
-FROM node:24-alpine
+FROM node:25-alpine
 
 WORKDIR /app
 
